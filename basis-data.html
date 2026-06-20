@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basis Data - DillaBelajar.ID</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DillaBelajar.ID</a>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="materi.html" class="nav-link">Materi</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <article class="materi-detail">
+        <div class="container">
+            <a href="materi.html" class="btn-back">← Kembali ke Materi</a>
+            <h1>Basis Data</h1>
+            
+            <section class="materi-section">
+                <h2>Penjelasan Materi</h2>
+                <p>Basis data adalah kumpulan data yang disimpan secara terorganisir untuk memudahkan pengelolaan, pencarian, dan manipulasi data. Basis data relasional menggunakan tabel dengan relasi antar tabel.</p>
+                <p>Struktur dasar basis data:</p>
+                <ul>
+                    <li>Tabel - kumpulan data dengan baris (record) dan kolom (field)</li>
+                    <li>Record/Baris - satu entri data</li>
+                    <li>Field/Kolom - atribut dari data (nama, umur, dll)</li>
+                    <li>Primary Key - kunci unik untuk mengidentifikasi setiap record</li>
+                    <li>Foreign Key - kunci yang merujuk ke tabel lain</li>
+                    <li>Constraint - batasan aturan data (NOT NULL, UNIQUE, CHECK)</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Contoh Kode</h2>
+                <div class="code-block">
+                    <pre><code>-- SQL untuk basis data
+
+-- Membuat tabel
+CREATE TABLE siswa (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nama VARCHAR(100) NOT NULL,
+    kelas INT,
+    jurusan VARCHAR(50)
+);
+
+-- Menambah data
+INSERT INTO siswa (nama, kelas, jurusan) VALUES 
+('Dilla', 11, 'IPA'),
+('Raka', 11, 'IPS');
+
+-- Membaca data
+SELECT nama, kelas FROM siswa WHERE kelas = 11;
+
+-- Mengupdate data
+UPDATE siswa SET kelas = 12 WHERE nama = 'Dilla';
+
+-- Menghapus data
+DELETE FROM siswa WHERE id = 1;
+
+-- Relasi antar tabel
+CREATE TABLE nilai (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    siswa_id INT,
+    mata_pelajaran VARCHAR(50),
+    nilai INT,
+    FOREIGN KEY (siswa_id) REFERENCES siswa(id)
+);</code></pre>
+                </div>
+            </section>
+
+            <section class="materi-section">
+                <h2>Ringkasan</h2>
+                <ul class="ringkasan-list">
+                    <li>SQL adalah bahasa untuk mengelola database (Structured Query Language)</li>
+                    <li>DDL untuk struktur (CREATE, ALTER, DROP), DML untuk data (SELECT, INSERT, UPDATE, DELETE)</li>
+                    <li>Relasi antar tabel dengan foreign key untuk integritas data</li>
+                    <li>DBMS: MySQL, PostgreSQL, SQLite, Oracle, SQL Server</li>
+                    <li>Normalisasi: 1NF (atomik), 2NF (dependensi utama), 3NF (tidak transitif)</li>
+                    <li>Index mempercepat pencarian data pada kolom tertentu</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Latihan Soal</h2>
+                <div class="latihan-container">
+                    <article class="latihan-item">
+                        <h3>Soal 1: Query Nilai Tertinggi</h3>
+                        <p>Buat query SQL untuk mencari siswa dengan nilai tertinggi pada mata pelajaran Matematika!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>SELECT nama, nilai FROM nilai 
+WHERE mata_pelajaran = 'Matematika' 
+ORDER BY nilai DESC 
+LIMIT 1;</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 2: SELECT vs INSERT</h3>
+                        <p>Jelaskan perbedaan SELECT dan INSERT serta contoh penggunaannya!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>SELECT:</strong> Mengambil data dari database</li>
+                                <li><strong>INSERT:</strong> Menambahkan data baru ke tabel</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 3: Constraint NOT NULL</h3>
+                        <p>Apa fungsi constraint NOT NULL pada kolom database!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <p><strong>NOT NULL:</strong> Memastikan kolom tidak boleh kosong, harus diisi nilai.</p>
+                            <pre><code>CREATE TABLE contoh (
+    nama VARCHAR(100) NOT NULL  -- Wajib diisi
+);</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 4: Relasi Tabel Siswa-Kelas</h3>
+                        <p>Buat relasi antara tabel siswa dan kelas dengan foreign key!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>CREATE TABLE kelas (
+    id_kelas INT PRIMARY KEY,
+    nama_kelas VARCHAR(50)
+);
+
+CREATE TABLE siswa (
+    id INT PRIMARY KEY,
+    nama VARCHAR(100),
+    id_kelas INT,
+    FOREIGN KEY (id_kelas) REFERENCES kelas(id_kelas)
+);</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 5: Normalisasi Database</h3>
+                        <p>Jelaskan konsep normalisasi database dan tujuannya!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li>Mengurangi duplikasi data</li>
+                                <li>Meningkatkan integritas data</li>
+                                <li>Memudahkan pemeliharaan database</li>
+                                <li>Mencegah anomali (insert, update, delete)</li>
+                            </ul>
+                        </details>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </article>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DillaBelajar.ID</p>
+            <p class="quote">"Belajar hari ini, sukses di masa depan"</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="materi.html">Materi</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

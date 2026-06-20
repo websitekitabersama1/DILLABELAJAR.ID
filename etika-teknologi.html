@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etika Teknologi - DillaBelajar.ID</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DillaBelajar.ID</a>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="materi.html" class="nav-link">Materi</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <article class="materi-detail">
+        <div class="container">
+            <a href="materi.html" class="btn-back">← Kembali ke Materi</a>
+            <h1>Etika Teknologi</h1>
+            
+            <section class="materi-section">
+                <h2>Penjelasan Materi</h2>
+                <p>Etika teknologi adalah prinsip dan nilai yang mengatur penggunaan teknologi secara bertanggung jawab dan tepat. Etika ini penting untuk mencegah penyalahgunaan teknologi.</p>
+                <p>Istilah penting:</p>
+                <ul>
+                    <li>Hak cipta (copyright) - perlindungan karya intelektual dari penggunaan tanpa izin</li>
+                    <li>Plagiarisme - pengambilan karya orang lain tanpa kredit</li>
+                    <li>Privacy data - perlindungan data pribadi dari pencurian/penggunaan tidak sah</li>
+                    <li>Digital footprint - jejak digital di internet (postingan, like, share, dll)</li>
+                    <li>Ketergantungan teknologi - penggunaan berlebihan yang mengganggu aktivitas</li>
+                    <li>AI Ethics - etika penggunaan kecerdasan buatan</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Contoh Kode</h2>
+                <div class="code-block">
+                    <pre><code># Contoh timer istirahat layar (anti gadget addiction)
+import time
+
+class TimerIstirahat:
+    def __init__(self, menit=30):
+        self.detik = menit * 60
+    
+    def mulai(self):
+        print(f"Istirahat selama {self.detik} detik")
+        time.sleep(self.detik)
+        print("Waktunya kembali belajar!")
+
+# Penggunaan
+timer = TimerIstirahat(25)  # 25 menit
+# timer.mulai()
+
+# Contoh validasi lisensi open source
+def cek_lisensi(nama_file):
+    lisensi = ["MIT", "GPL", "Apache", "BSD"]
+    print(f"File {nama_file} menggunakan lisensi open source")
+    return True
+
+# Contoh backup data etis
+import json
+
+def simpan_data_etis(data, nama_file):
+    """Menyimpan data dengan aman dan terstruktur"""
+    try:
+        with open(f"{nama_file}.json", 'w') as f:
+            json.dump(data, f, indent=2)
+        print("Data tersimpan dengan aman")
+    except Exception as e:
+        print(f"Error: {e}")</code></pre>
+                </div>
+            </section>
+
+            <section class="materi-section">
+                <h2>Ringkasan</h2>
+                <ul class="ringkasan-list">
+                    <li>Hormati hak cipta orang lain - selalu beri kredit saat pakai karya</li>
+                    <li>Jaga privasi diri dan orang lain - tidak sembarangan share data</li>
+                    <li>Gunakan teknologi secara bijak - atur waktu penggunaan</li>
+                    <li>Berikan sumber saat mengutip karya (nama, judul, tahun)</li>
+                    <li>Ikuti aturan komunitas online (tidak spam, tidak bully)</li>
+                    <li>Lisensi open source: memungkinkan penggunaan gratis dengan syarat</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Latihan Soal</h2>
+                <div class="latihan-container">
+                    <article class="latihan-item">
+                        <h3>Soal 1: Plagiarism vs Paraphrase</h3>
+                        <p>Apa perbedaan plagiarism dan paraphrase? Mana yang etis?</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>Plagiarism:</strong> Mengambil karya orang lain tanpa kredit - tidak etis!</li>
+                                <li><strong>Paraphrase:</strong> Mengutip dengan kata sendiri + sumber - etis!</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 2: Lisensi Open Source</h3>
+                        <p>Jelaskan pentingnya lisensi open source dalam pengembangan perangkat lunak!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <p>Open source memungkinkan kolaborasi, review kode, dan penggunaan gratis. Lisensinya (MIT, GPL, Apache) menjamin hak penggunaan yang sah dan menghormati kontribusi.</p>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 3: Menjaga Privasi Media Sosial</h3>
+                        <p>Bagaimana cara menjaga privasi di media sosial?</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ol>
+                                <li>Atur pengaturan privasi akun</li>
+                                <li>Jangan share info sensitif (alamat, sekolah, no HP)</li>
+                                <li>Verifikasi follow/friend sebelum terhubung</li>
+                                <li>Gunakan dua faktor autentikasi</li>
+                                <li>Hati-hati dengan aplikasi pihak ketiga</li>
+                            </ol>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 4: Dampak Negatif Gadget</h3>
+                        <p>Apa dampak negatif gadget bagi kesehatan mata dan cara mengatasinya?</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>Dampak:</strong> Mata lelah (asthenopia), gangguan tidur, postur menungkung</li>
+                                <li><strong>Solusi:</strong> Istirahat 20-20-20 (setiap 20 menit lihat objek 20 kaki), blue light filter, atur posisi layar</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 5: Etika di Dunia Kerja</h3>
+                        <p>Sebutkan 3 peraturan etika di dunia kerja teknologi!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ol>
+                                <li>Jaga kerahasiaan data perusahaan (confidentiality)</li>
+                                <li>Gunakan sumber daya perusahaan untuk kepentingan kantor</li>
+                                <li>Hormati kolamga teknisi dan tim Anda</li>
+                            </ol>
+                        </details>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </article>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DillaBelajar.ID</p>
+            <p class="quote">"Belajar hari ini, sukses di masa depan"</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="materi.html">Materi</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keamanan Digital - DillaBelajar.ID</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DillaBelajar.ID</a>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="materi.html" class="nav-link">Materi</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <article class="materi-detail">
+        <div class="container">
+            <a href="materi.html" class="btn-back">← Kembali ke Materi</a>
+            <h1>Keamanan Digital</h1>
+            
+            <section class="materi-section">
+                <h2>Penjelasan Materi</h2>
+                <p>Keamanan digital adalah perlindungan perangkat, jaringan, dan data dari ancaman siber dan akses tidak sah. Keamanan ini melibatkan teknis, manajemen, dan kebijakan.</p>
+                <p>Ancaman keamanan:</p>
+                <ul>
+                    <li>Malware - perangkat lunak berbahaya (virus, worm, trojan)</li>
+                    <li>Phishing - upaya mencurigai informasi sensitif lewat email/pesan palsu</li>
+                    <li>DDoS - serangan yang membuat sistem tidak responsif dengan traffic berlebihan</li>
+                    <li>Social Engineering - manipulasi psikologis untuk dapatkan data</li>
+                    <li>Ransomware - memanfaatkan data sampai dibayar (encrypt data)</li>
+                    <li>Mitm (Man-in-the-Middle) - penyadapan komunikasi antara dua pihak</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Contoh Kode</h2>
+                <div class="code-block">
+                    <pre><code># Validasi password sederhana
+import re
+
+def validasi_password(password):
+    errors = []
+    if len(password) < 8:
+        errors.append("Password terlalu pendek (min 8 karakter)")
+    if not re.search("[A-Z]", password):
+        errors.append("Harus ada huruf besar")
+    if not re.search("[a-z]", password):
+        errors.append("Harus ada huruf kecil")
+    if not re.search("[0-9]", password):
+        errors.append("Harus ada angka")
+    if not re.search("[!@#$%]", password):
+        errors.append("Harus ada karakter khusus")
+    return errors if errors else ["Password valid"]
+
+# Enkripsi sederhana (simmetrik)
+def enkripsi_sederhana(teks, kunci=3):
+    hasil = ""
+    for char in teks:
+        if char.isalpha():
+            hasil += chr((ord(char) + kunci) % 256)
+        else:
+            hasil += char
+    return hasil
+
+print(enkripsi_sederhana("Python"))  # Contoh enkripsi</code></pre>
+                </div>
+            </section>
+
+            <section class="materi-section">
+                <h2>Ringkasan</h2>
+                <ul class="ringkasan-list">
+                    <li>Gunakan password yang kuat (kombinasi huruf besar, kecil, angka, simbol)</li>
+                    <li>Aktifkan 2FA (Two-Factor Authentication) untuk keamanan tambahan</li>
+                    <li>Waspadai link dan lampiran mencurigakan (hover dulu lihat URL)</li>
+                    <li>Update software secara teratur untuk patch keamanan</li>
+                    <li>Backup data penting secara rutin (3-2-1 rule: 3 copy, 2 media, 1 offsite)</li>
+                    <li>Gunakan VPN untuk koneksi publik (WiFi cafe, airport)</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Latihan Soal</h2>
+                <div class="latihan-container">
+                    <article class="latihan-item">
+                        <h3>Soal 1: Antivirus vs Firewall</h3>
+                        <p>Jelaskan perbedaan antivirus dan firewall serta fungsi masing-masing!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>Antivirus:</strong> Mendeteksi dan menghapus malware yang sudah ada</li>
+                                <li><strong>Firewall:</strong> Memblokir atau mengizinkan traffic jaringan masuk/keluar</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 2: Enkripsi Data</h3>
+                        <p>Apa itu enkripsi data? Sebutkan dua jenis enkripsi!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>Enkripsi:</strong> Proses mengubah data menjadi format tidak bisa dibaca tanpa kunci</li>
+                                <li><strong>Symmetric (AES):</strong> Kunci yang sama untuk enkripsi dan dekripsi</li>
+                                <li><strong>Asymmetric (RSA):</strong> Kunci publik dan private berbeda</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 3: Mencegah Phishing</h3>
+                        <p>Sebutkan 5 cara mencegah phishing!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ol>
+                                <li>Periksa alamat pengirim email</li>
+                                <li>Hover link sebelum klik</li>
+                                <li>Jangan klik link mencurigakan</li>
+                                <li>Gunakan email security filter</li>
+                                <li>Verifikasi langsung ke sumber terpercaya</li>
+                            </ol>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 4: Hashing Password</h3>
+                        <p>Jelaskan konsep hashing password dan kenapa penting!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>import hashlib
+
+# Hashing satu arah - tidak bisa dikembalikan
+password = "Dilla123"
+hashed = hashlib.sha256(password.encode()).hexdigest()
+print(hashed)  # Output: hash unik 64 karakter
+
+# Pros: tidak bisa dilihat password asli
+# Cons: butuh salt untuk mencegah rainbow table</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 5: Serangan MITM</h3>
+                        <p>Apa itu serangan MITM? Bagaimana cara mengantisipasinya!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <p><strong>MITM (Man-in-the-Middle):</strong> Penyerang menyadap komunikasi antara dua pihak tanpa diketahui.</p>
+                            <p><strong>Pencegahan:</strong> Pakai HTTPS, VPN, hindari WiFi publik untuk transaksi sensitif.</p>
+                        </details>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </article>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DillaBelajar.ID</p>
+            <p class="quote">"Belajar hari ini, sukses di masa depan"</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="materi.html">Materi</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

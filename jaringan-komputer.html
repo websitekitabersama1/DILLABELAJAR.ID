@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaringan Komputer - DillaBelajar.ID</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DillaBelajar.ID</a>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="materi.html" class="nav-link">Materi</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <article class="materi-detail">
+        <div class="container">
+            <a href="materi.html" class="btn-back">← Kembali ke Materi</a>
+            <h1>Jaringan Komputer</h1>
+            
+            <section class="materi-section">
+                <h2>Penjelasan Materi</h2>
+                <p>Jaringan komputer adalah kumpulan komputer yang saling terhubung untuk berbagi data dan sumber daya. Jaringan ini memungkinkan komunikasi antar perangkat melalui protokol dan teknologi tertentu.</p>
+                <p>Jenis jaringan komputer:</p>
+                <ul>
+                    <li>LAN (Local Area Network) - jaringan lokal kecil (rumah, kantor)</li>
+                    <li>WAN (Wide Area Network) - jaringan luas seperti internet</li>
+                    <li>WLAN (Wireless LAN) - jaringan dengan WiFi</li>
+                    <li>MAN (Metropolitan Area Network) - jaringan kota</li>
+                    <li>WIFI - standar wireless untuk LAN</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Contoh Kode</h2>
+                <div class="code-block">
+                    <pre><code># Informasi jaringan sederhana
+import socket
+import platform
+
+def info_jaringan():
+    hostname = socket.gethostname()
+    ip_local = socket.gethostbyname(hostname)
+    return f"""
+Hostname: {hostname}
+IP Address: {ip_local}
+Sistem: {platform.system()}
+"""
+
+print(info_jaringan())
+
+# Simple chat server sederhana (simulasi konsep)
+class ServerSederhana:
+    def __init__(self, nama):
+        self.nama = nama
+        self.klien = []
+    
+    def tambah_klien(self, klien):
+        self.klien.append(klien)
+        return f"{klien} terhubung"
+    
+    def broadcast(self, pesan):
+        return f"Mengirim ke semua: {pesan}"</code></pre>
+                </div>
+            </section>
+
+            <section class="materi-section">
+                <h2>Ringkasan</h2>
+                <ul class="ringkasan-list">
+                    <li>IP Address untuk identifikasi perangkat di jaringan (IPv4: 192.168.x.x)</li>
+                    <li>Router menghubungkan jaringan berbeda dan menyalurkan paket data</li>
+                    <li>Protokol TCP/IP untuk komunikasi internet (TCP=terhubung, IP=alamat)</li>
+                    <li>OSI Layer 7 model jaringan (Physical, Data Link, Network, Transport, Session, Presentation, Application)</li>
+                    <li>Switch untuk jaringan lokal, Hub untuk broadcast semua paket</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Latihan Soal</h2>
+                <div class="latihan-container">
+                    <article class="latihan-item">
+                        <h3>Soal 1: IP Private vs Public</h3>
+                        <p>Jelaskan perbedaan IP private dan public serta contohnya!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>IP Private:</strong> Hanya untuk jaringan lokal (192.168.x.x, 10.x.x.x, 172.16.x.x)</li>
+                                <li><strong>IP Public:</strong> Untuk akses internet secara global (diberikan ISP)</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 2: DNS</h3>
+                        <p>Apa itu DNS dan fungsi DNS dalam jaringan!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <p><strong>DNS (Domain Name System):</strong> Menerjemahkan nama domain (google.com) menjadi IP address sehingga browser bisa menemukan server tujuan.</p>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 3: Protokol Jaringan</h3>
+                        <p>Sebutkan 5 protokol jaringan yang kamu ketahui beserta fungsinya!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>HTTP/HTTPS:</strong> Transfer halaman web</li>
+                                <li><strong>FTP:</strong> Transfer file</li>
+                                <li><strong>TCP:</strong> Koneksi terjamin (reliable)</li>
+                                <li><strong>UDP:</strong> Koneksi cepat tapi tidak terjamin</li>
+                                <li><strong>SMTP:</strong> Pengiriman email</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 4: Client-Server</h3>
+                        <p>Jelaskan konsep client-server dengan contoh nyata!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <p><strong>Client-Server:</strong> Arsitektur jaringan dimana client mengirim request dan server merespons. Contoh: browser (client) meminta halaman web dari web server.</p>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 5: Bandwidth</h3>
+                        <p>Apa itu bandwidth dalam jaringan dan satuan yang digunakan!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <p><strong>Bandwidth:</strong> Kapasitas pita frekuensi untuk menransmisikan data. Satuan: bps (bit per second), Kbps, Mbps, Gbps.</p>
+                        </details>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </article>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DillaBelajar.ID</p>
+            <p class="quote">"Belajar hari ini, sukses di masa depan"</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="materi.html">Materi</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

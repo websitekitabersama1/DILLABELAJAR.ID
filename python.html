@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemrograman Python - DillaBelajar.ID</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DillaBelajar.ID</a>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="materi.html" class="nav-link">Materi</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <article class="materi-detail">
+        <div class="container">
+            <a href="materi.html" class="btn-back">← Kembali ke Materi</a>
+            <h1>Pemrograman Python</h1>
+            
+            <section class="materi-section">
+                <h2>Penjelasan Materi</h2>
+                <p>Python adalah bahasa pemrograman tingkat tinggi yang mudah dipelajari dengan sintaks yang bersih dan mudah dipahami. Python mendukung pemrograman berorientasi objek dan imperatif.</p>
+                <p>Keunggulan Python:</p>
+                <ul>
+                    <li>Sintaks sederhana dan mudah dibaca</li>
+                    <li>Mempunyai banyak library untuk berbagai kebutuhan</li>
+                    <li>Cocok untuk pemula maupun profesional</li>
+                    <li>Dukungan komunitas yang besar</li>
+                    <li>Cross-platform (Windows, macOS, Linux)</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Contoh Kode</h2>
+                <div class="code-block">
+                    <pre><code># Variabel dan Tipe Data
+nama = "Dilla"          # string
+umur = 17               # integer
+tinggi = 165.5          # float
+aktif = True            # boolean
+
+# List
+buah = ["apel", "jeruk", "mangga"]
+buah.append("anggur")
+
+# Dictionary
+siswa = {
+    "nama": "Dilla",
+    "kelas": 11,
+    "jurusan": "IPA"
+}
+
+# Fungsi
+def hitung_luas(panjang, lebar):
+    return panjang * lebar
+
+# Kelas
+class Siswa:
+    def __init__(self, nama, nisn):
+        self.nama = nama
+        self.nisn = nisn
+    
+    def perkenalan(self):
+        return f"Nama: {self.nama}, NISN: {self.nisn}"
+
+# Loop
+for i in range(5):
+    print(i)</code></pre>
+                </div>
+            </section>
+
+            <section class="materi-section">
+                <h2>Ringkasan</h2>
+                <ul class="ringkasan-list">
+                    <li>Python menggunakan indentasi untuk struktur kode (bukan kurung kurawal)</li>
+                    <li>Variabel tidak perlu dideklarasikan tipe datanya</li>
+                    <li>Fungsi dengan def, kelas dengan class</li>
+                    <li>Library populer: numpy (numerik), pandas (data), flask (web)</li>
+                    <li>Comment menggunakan tanda #</li>
+                    <li>List pakai [], tuple pakai (), dict pakai {}</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Latihan Soal</h2>
+                <div class="latihan-container">
+                    <article class="latihan-item">
+                        <h3>Soal 1: Fungsi Persegi</h3>
+                        <p>Buat fungsi hitung_luas_persegi(sisi) yang mengembalikan luas persegi!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>def hitung_luas_persegi(sisi):
+    return sisi * sisi
+
+# atau
+def hitung_luas_persegi(sisi):
+    return sisi ** 2
+
+print(hitung_luas_persegi(5))  # Output: 25</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 2: Bilangan Genap</h3>
+                        <p>Buat program untuk menampilkan bilangan genap dari 1-20!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>for i in range(1, 21):
+    if i % 2 == 0:
+        print(i)</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 3: Kelas Siswa</h3>
+                        <p>Buat kelas dengan atribut nama dan umur, lalu buat objek!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>class Siswa:
+    def __init__(self, nama, umur):
+        self.nama = nama
+        self.umur = umur
+
+siswa1 = Siswa("Dilla", 17)
+print(siswa1.nama, siswa1.umur)</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 4: List ke Dictionary</h3>
+                        <p>Ubah list [1,2,3,4,5] menjadi dictionary dengan nilai kuadrat!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>data = [1, 2, 3, 4, 5]
+hasil = {x: x**2 for x in data}
+print(hasil)  # Output: {1: 1, 2: 4, 3: 9, 4: 16, 5: 25}</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 5: Nilai Maksimum</h3>
+                        <p>Cari nilai maksimum dari list [5, 2, 9, 1, 7] tanpa max()!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>data = [5, 2, 9, 1, 7]
+maks = data[0]
+for nilai in data:
+    if nilai > maks:
+        maks = nilai
+print(maks)  # Output: 9</code></pre>
+                        </details>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </article>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DillaBelajar.ID</p>
+            <p class="quote">"Belajar hari ini, sukses di masa depan"</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="materi.html">Materi</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

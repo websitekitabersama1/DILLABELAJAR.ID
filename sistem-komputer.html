@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Komputer Lanjutan - DillaBelajar.ID</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DillaBelajar.ID</a>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="materi.html" class="nav-link">Materi</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <article class="materi-detail">
+        <div class="container">
+            <a href="materi.html" class="btn-back">← Kembali ke Materi</a>
+            <h1>Sistem Komputer Lanjutan</h1>
+            
+            <section class="materi-section">
+                <h2>Penjelasan Materi</h2>
+                <p>Sistem komputer terdiri dari hardware, software, dan brainware yang bekerja sama untuk memproses data. Hardware adalah komponen fisik, software adalah program, dan brainware adalah pengguna.</p>
+                <p>Komponen utama sistem komputer:</p>
+                <ul>
+                    <li>CPU (Central Processing Unit) - otak komputer, mengolah instruksi</li>
+                    <li>RAM - memori sementara untuk proses aktif</li>
+                    <li>Storage - menyimpan data secara permanen (HDD, SSD)</li>
+                    <li>Motherboard - papan sirkuit tempat komponen disambung</li>
+                    <li>GPU - mengolah grafis dan visual</li>
+                    <li>PSU - menyuplai daya ke komponen</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Contoh Kode</h2>
+                <div class="code-block">
+                    <pre><code># Representasi sistem komputer
+class Komputer:
+    def __init__(self):
+        self.cpu = "Intel i5-12400F"
+        self.ram = "16GB DDR4"
+        self.storage = "512GB SSD"
+        self.gpu = "GTX 1650"
+    
+    def spesifikasi(self):
+        return f"CPU: {self.cpu}\nRAM: {self.ram}\nStorage: {self.storage}\nGPU: {self.gpu}"
+    
+    def boot(self):
+        return "Komputer sedang dinyalakan..."
+
+pc = Komputer()
+print(pc.spesifikasi())
+print(pc.boot())</code></pre>
+                </div>
+            </section>
+
+            <section class="materi-section">
+                <h2>Ringkasan</h2>
+                <ul class="ringkasan-list">
+                    <li>CPU memproses semua perintah komputer dengan clock speed tertentu</li>
+                    <li>RAM menyimpan data sementara saat komputer hidup (volatile)</li>
+                    <li>Storage (HDD/SSD) untuk penyimpanan permanen (non-volatile)</li>
+                    <li>Motherboard menghubungkan semua komponen dengan bus sirkuit</li>
+                    <li>GPU khusus mengolah grafis untuk gaming atau desain</li>
+                    <li>PSU mengubah listrik AC menjadi DC untuk komponen</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Latihan Soal</h2>
+                <div class="latihan-container">
+                    <article class="latihan-item">
+                        <h3>Soal 1: Fungsi CPU</h3>
+                        <p>Jelaskan fungsi masing-masing komponen CPU: ALU, CU, Register!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>ALU (Arithmetic Logic Unit):</strong> Melakukan operasi aritmatika dan logika</li>
+                                <li><strong>CU (Control Unit):</strong> Mengontrol alur data dan instruksi</li>
+                                <li><strong>Register:</strong> Menyimpan data sementara untuk diproses CPU</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 2: RAM DDR3 vs DDR4</h3>
+                        <p>Bandingkan kecepatan RAM DDR3 dan DDR4 secara singkat!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>DDR3:</strong> Kecepatan maksimal ~1600 MHz, lebih hemat daya</li>
+                                <li><strong>DDR4:</strong> Kecepatan maksimal ~3200+ MHz, lebih efisien</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 3: HDD vs SSD</h3>
+                        <p>Apa perbedaan HDD dan SSD beserta kelebihan masing-masing!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>HDD:</strong> Menggunakan magnetik, lebih murah, lebih lambat</li>
+                                <li><strong>SSD:</strong> Menggunakan memori flash, lebih cepat, lebih mahal</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 4: Diagram Sistem Komputer</h3>
+                        <p>Buat diagram sistem komputer sederhana (deskriptif)!<br>Urutan komponen yang saling terhubung?</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>Input Device → Motherboard → CPU → RAM → GPU → Output Device
+                              ↓
+                           Storage (SSD/HDD)</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 5: Port Motherboard</h3>
+                        <p>Sebutkan 5 tipe port yang ada pada motherboard beserta fungsinya!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li>USB (Universal Serial Bus) - koneksi peripheral</li>
+                                <li>HDMI - output video dan audio</li>
+                                <li>Audio Jack - koneksi audio</li>
+                                <li>Ethernet - koneksi jaringan kabel</li>
+                                <li>Thunderbolt - transfer data super cepat</li>
+                            </ul>
+                        </details>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </article>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DillaBelajar.ID</p>
+            <p class="quote">"Belajar hari ini, sukses di masa depan"</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="materi.html">Materi</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

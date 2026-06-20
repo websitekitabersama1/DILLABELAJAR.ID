@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algoritma & Struktur Data - DillaBelajar.ID</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DillaBelajar.ID</a>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="materi.html" class="nav-link">Materi</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <article class="materi-detail">
+        <div class="container">
+            <a href="materi.html" class="btn-back">← Kembali ke Materi</a>
+            <h1>Algoritma & Struktur Data</h1>
+            
+            <section class="materi-section">
+                <h2>Penjelasan Materi</h2>
+                <p>Algoritma adalah langkah-langkah logis untuk menyelesaikan masalah secara sistematis. Struktur data adalah cara menyimpan dan mengorganisir data untuk penggunaan yang efisien.</p>
+                <p>Struktur data utama:</p>
+                <ul>
+                    <li>Array - kumpulan data dengan indeks (0, 1, 2, ...)</li>
+                    <li>Stack - LIFO (Last In First Out), seperti tumpukan buku</li>
+                    <li>Queue - FIFO (First In First Out), seperti antrian</li>
+                    <li>Linked List - rantai data terhubung dengan pointer</li>
+                    <li>Tree - struktur berupa pohon dengan root node</li>
+                    <li>Graph - hubungan antar node dengan edge</li>
+                    <li>Hash Table - penyimpanan dengan key-value pair</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Contoh Kode</h2>
+                <div class="code-block">
+                    <pre><code># Sorting: Bubble Sort
+def bubble_sort(arr):
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n-i-1):
+            if arr[j] > arr[j+1]:
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+    return arr
+
+# Stack (LIFO)
+stack = []
+stack.append(1)  # push
+stack.append(2)
+stack.append(3)
+print(stack.pop())  # output: 3 (terakhir masuk, pertama keluar)
+
+# Queue (FIFO)
+from collections import deque
+queue = deque()
+queue.append("A")
+queue.append("B")
+queue.append("C")
+print(queue.popleft())  # output: A (pertama masuk, pertama keluar)
+
+# Binary Search
+def binary_search(arr, target):
+    left, right = 0, len(arr) - 1
+    while left <= right:
+        mid = (left + right) // 2
+        if arr[mid] == target:
+            return mid
+        elif arr[mid] < target:
+            left = mid + 1
+        else:
+            right = mid - 1
+    return -1</code></pre>
+                </div>
+            </section>
+
+            <section class="materi-section">
+                <h2>Ringkasan</h2>
+                <ul class="ringkasan-list">
+                    <li>Algoritma harus terukur, efektif, dan efisien</li>
+                    <li>Big O notation mengukur kompleksitas waktu (O(1), O(n), O(n²))</li>
+                    <li>Sorting: Bubble, Selection, Insertion, Quick, Merge sort</li>
+                    <li>Searching: Linear search O(n), Binary search O(log n)</li>
+                    <li>Stack: push, pop, peek, isEmpty</li>
+                    <li>Queue: enqueue, dequeue, front, rear</li>
+                </ul>
+            </section>
+
+            <section class="materi-section">
+                <h2>Latihan Soal</h2>
+                <div class="latihan-container">
+                    <article class="latihan-item">
+                        <h3>Soal 1: Urutkan dengan Bubble Sort</h3>
+                        <p>Urutkan data [5, 2, 8, 1, 9] dengan bubble sort!<br>Tuliskan langkah-langkahnya!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>def bubble_sort(arr):
+    n = len(arr)
+    for i in range(n):
+        for j in range(0, n-i-1):
+            if arr[j] > arr[j+1]:
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+    return arr
+
+data = [5, 2, 8, 1, 9]
+hasil = bubble_sort(data.copy())
+print(hasil)  # [1, 2, 5, 8, 9]</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 2: Binary Search</h3>
+                        <p>Cari nilai 7 dalam list [1, 3, 5, 7, 9, 11] dengan binary search!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>def binary_search(arr, target):
+    left, right = 0, len(arr) - 1
+    while left <= right:
+        mid = (left + right) // 2
+        if arr[mid] == target:
+            return mid
+        elif arr[mid] < target:
+            left = mid + 1
+        else:
+            right = mid - 1
+    return -1
+
+data = [1, 3, 5, 7, 9, 11]
+print(binary_search(data, 7))  # Output: 3 (indeks ke-3)</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 3: Implementasi Stack</h3>
+                        <p>Implementasi stack dengan list Python yang memiliki push, pop, dan display!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>class Stack:
+    def __init__(self):
+        self.items = []
+    
+    def push(self, item):
+        self.items.append(item)
+    
+    def pop(self):
+        if not self.is_empty():
+            return self.items.pop()
+        return "Stack kosong"
+    
+    def is_empty(self):
+        return len(self.items) == 0
+    
+    def display(self):
+        return self.items
+
+s = Stack()
+s.push("A")
+s.push("B")
+s.push("C")
+print(s.display())  # ['A', 'B', 'C']
+print(s.pop())      # 'C'
+print(s.display())  # ['A', 'B']</code></pre>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 4: Stack vs Queue</h3>
+                        <p>Jelaskan perbedaan stack dan queue dengan contoh kehidupan sehari-hari!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <ul>
+                                <li><strong>Stack (LIFO):</strong> Seperti tumpukan piring - piring terakhir yang diletakkan akan diambil pertama kali</li>
+                                <li><strong>Queue (FIFO):</strong> Seperti antrian di bank - orang pertama yang mengantri akan dilayani pertama kali</li>
+                            </ul>
+                        </details>
+                    </article>
+                    
+                    <article class="latihan-item">
+                        <h3>Soal 5: Big O Notation</h3>
+                        <p>Hitung kompleksitas waktu O(n) dari algoritma pencarian linear!</p>
+                        <details class="jawaban-detail">
+                            <summary>Lihat Jawaban</summary>
+                            <pre><code>def linear_search(arr, target):
+    for i in range(len(arr)):  # Loop n kali
+        if arr[i] == target:
+            return i
+    return -1
+
+# Kompleksitas: O(n) - linear
+# Worst case: harus mencari semua elemen (n kali)</code></pre>
+                        </details>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </article>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DillaBelajar.ID</p>
+            <p class="quote">"Belajar hari ini, sukses di masa depan"</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="materi.html">Materi</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
